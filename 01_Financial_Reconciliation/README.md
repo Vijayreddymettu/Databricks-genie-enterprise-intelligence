@@ -39,9 +39,8 @@ Baseline: 10,000 synthetic transactions, USD 92,497,348.23 GWP. A controlled +US
 ![Stage trace](screenshots/04_stage_trace.png)
 
 ## Supporting material
-- [Genie configuration reconstruction](genie_configuration/README.md)
+- [Genie configuration reconstruction](notebooks/01_Financial_Reconciliation/03_genie_configuration/README.md)
 - [Dashboard reconstruction](dashboard/README.md)
 - [Test results and limitations](test_results/README.md)
-- [Interview preparation](interview_notes/README.md)
 
 Native Genie and dashboard exports are not included. No claim of production readiness or complete automated benchmark coverage.
