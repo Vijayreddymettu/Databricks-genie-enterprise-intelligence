@@ -8,17 +8,7 @@
 Finance needs to detect gross written premium (GWP) differences and trace them to the affected policy, transaction and processing stage without manually writing SQL.
 
 ## Architecture
-```mermaid
-flowchart LR
- S[Synthetic Guidewire and Legacy PAS] --> L[Landing files] --> B[Bronze Auto Loader] --> V[Silver validation and Delta MERGE] --> G[Gold fact and monthly aggregate]
- S --> R[Reconciliation views]
- L --> R
- B --> R
- V --> R
- G --> R
- R --> D[Finance dashboard]
- R --> A[Financial Reconciliation Genie]
-```
+![Architecture: sources to Landing, Bronze, Silver and Gold, compared by reconciliation views that feed a finance dashboard and a Genie space](screenshots/architecture.png)
 
 ## Reproduce the lab
 Use an isolated Databricks Free Edition workspace with Unity Catalog, notebook compute and a SQL warehouse. Import the source notebooks preserving their directories. Run in this order, inspecting each cell and its prerequisites:
