@@ -2,6 +2,8 @@
 
 # Enterprise Financial AI Assistant
 
+![Databricks](https://img.shields.io/badge/Databricks-Genie%20REST%20API-FF3621) ![app](https://img.shields.io/badge/app-Streamlit-FF4B4B) ![language](https://img.shields.io/badge/language-Python-3776AB) ![release](https://img.shields.io/badge/release-v1.0-2ea44f)
+
 ## 1. Project Overview
 
 A working enterprise AI chatbot integrating Databricks Genie, Unity Gateway, Python and Streamlit.
@@ -58,6 +60,13 @@ Intelligent Tool Selection
 - Conversation reset.
 - Environment configuration validation.
 - Session information and conversation tracking.
+
+## Engineering decisions worth explaining
+
+- **One tool, chosen by the model.** Company numbers go to Genie; general questions are answered directly.
+- **Show the proof.** Actual rows and generated SQL appear beside the model's wording.
+- **Guard the prompt.** The model is told never to invent figures and to treat tool results as data, not instructions.
+- **Fail clearly.** Failed, cancelled and timed-out Genie requests raise errors instead of returning a guess.
 
 ## 5. Technology Stack
 
@@ -198,7 +207,7 @@ The following results were validated using the synthetic insurance dataset devel
 - Local application bound to 127.0.0.1.
 - Financial data retrieved through the configured Databricks identity and its permissions.
 
-## 15. Known Limitations and Future Enhancements
+## 15. What's Next
 
 This is a working proof of concept, not a production deployment.
 
