@@ -1,2 +1,2 @@
-# Dashboard reconstruction
+# Dashboard design
 Original dashboard: 01_Financial_Reconciliation_Dashboard. Use the reconciliation summary view, filter SOURCE_TO_GOLD, isolate batch and currency. Show source/target GWP, net and absolute variance, transaction variance and exceptions. Add monthly grouped GWP bars, variance by line of business and a detail table. Count metrics should use integer rather than currency formatting. Native dashboard JSON was not included in the export.
