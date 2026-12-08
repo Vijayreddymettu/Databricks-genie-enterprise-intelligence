@@ -1,6 +1,6 @@
 ﻿# Transaction view metadata
 
-`insurance_genie.gold.vw_financial_reconciliation` stacks the independent source snapshot, Landing view, Bronze table, Silver table, and Gold fact using `UNION ALL`. The [view SQL](../notebooks/01_Financial_Reconciliation/02_Reconciliation_Engine/01_Build_Financial_Reconciliation_Views.py) filters each stage to the configured lab batch and preserves repeated rows. The currency remains an exposed column for explicit isolation in queries.
+`insurance_genie.gold.vw_financial_reconciliation` stacks the independent source snapshot, Landing view, Bronze table, Silver table, and Gold fact using `UNION ALL`. The [view SQL](../02_Reconciliation_Engine/01_Build_Financial_Reconciliation_Views.py) filters each stage to the configured lab batch and preserves repeated rows. The currency remains an exposed column for explicit isolation in queries.
 
 | Column | Business meaning | Suggested synonyms |
 | --- | --- | --- |

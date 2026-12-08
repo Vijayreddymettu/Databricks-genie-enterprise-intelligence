@@ -1,6 +1,6 @@
 ﻿# Summary view metadata
 
-`insurance_genie.gold.vw_financial_reconciliation_summary` has one row per path, source and target stage, batch, accounting period, source system, line of business, state, transaction type, and currency. The [view SQL](../notebooks/01_Financial_Reconciliation/02_Reconciliation_Engine/01_Build_Financial_Reconciliation_Views.py) first groups rows within each stage by the reporting dimensions plus `transaction_id`. It then full-outer-joins the grouped keys for each path using null-safe equality and rolls up the comparison results. Here, “source” means the upstream side of the selected path.
+`insurance_genie.gold.vw_financial_reconciliation_summary` has one row per path, source and target stage, batch, accounting period, source system, line of business, state, transaction type, and currency. The [view SQL](../02_Reconciliation_Engine/01_Build_Financial_Reconciliation_Views.py) first groups rows within each stage by the reporting dimensions plus `transaction_id`. It then full-outer-joins the grouped keys for each path using null-safe equality and rolls up the comparison results. Here, “source” means the upstream side of the selected path.
 
 | Column | Business meaning | Suggested synonyms |
 | --- | --- | --- |

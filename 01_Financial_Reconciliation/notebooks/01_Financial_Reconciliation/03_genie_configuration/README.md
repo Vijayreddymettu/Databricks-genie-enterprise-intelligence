@@ -1,6 +1,6 @@
 ﻿# Financial Reconciliation Genie configuration
 
-Manual reconstruction from the repository's lab notes, view definitions, and selected conversation evidence. See the [test record](../test_results/README.md) for observed results.
+Manual reconstruction from the repository's lab notes, view definitions, and selected conversation evidence. See the [test record](../../../test_results/README.md) for observed results.
 
 1. [Agent description](01_Agent_Description.md)
 2. [Common questions and demonstrated investigation](02_Common_Questions.md)

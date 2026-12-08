@@ -17,9 +17,9 @@ The questions below paraphrase the investigation steps. The screenshots capture 
 
 | Follow-up | Recorded evidence |
 | --- | --- |
-| What is the current Source-to-Gold status? | FAIL for `FIN_BATCH_20260630_001` in USD. Net and absolute GWP variance were USD 5,000, with one exception and zero transaction count difference. [Detection](../screenshots/01_detection.png) |
-| Which source system, accounting period, and line of business account for the variance? | Guidewire, May 2026, Commercial Auto. Both sides showed 268 transactions in that group, with one exception. [Drill-down](../screenshots/02_drilldown.png) |
-| Which transaction and policy are affected? | `TXN-00000001`, `POL-000001`, a Guidewire renewal dated May 29, 2026, in New Jersey. [Transaction](../screenshots/03_transaction.png) |
-| Where does the premium first diverge? | Gold. The trace shows USD 19,307.72 upstream. Adding the controlled USD 5,000 increment gives an expected Gold amount of USD 24,307.72. The exact Gold amount is clipped in the screenshot. [Stage trace](../screenshots/04_stage_trace.png) |
+| What is the current Source-to-Gold status? | FAIL for `FIN_BATCH_20260630_001` in USD. Net and absolute GWP variance were USD 5,000, with one exception and zero transaction count difference. [Detection](../../../screenshots/01_detection.png) |
+| Which source system, accounting period, and line of business account for the variance? | Guidewire, May 2026, Commercial Auto. Both sides showed 268 transactions in that group, with one exception. [Drill-down](../../../screenshots/02_drilldown.png) |
+| Which transaction and policy are affected? | `TXN-00000001`, `POL-000001`, a Guidewire renewal dated May 29, 2026, in New Jersey. [Transaction](../../../screenshots/03_transaction.png) |
+| Where does the premium first diverge? | Gold. The trace shows USD 19,307.72 upstream. Adding the controlled USD 5,000 increment gives an expected Gold amount of USD 24,307.72. The exact Gold amount is clipped in the screenshot. [Stage trace](../../../screenshots/04_stage_trace.png) |
 
-The validation notebook records a deliberate update to the Gold fact. The conversation's suggestion of a transformation defect exceeded what the stage comparison could establish. See the [test record](../test_results/README.md).
+The validation notebook records a deliberate update to the Gold fact. The conversation's suggestion of a transformation defect exceeded what the stage comparison could establish. See the [test record](../../../test_results/README.md).
