@@ -16,36 +16,7 @@ Enable business users to query governed financial reconciliation data using natu
 
 ## 3. Architecture
 
-```text
-Business User
-      |
-Streamlit Chatbot (app.py)
-      |
-Enterprise AI Agent (agent.py)
-      |
-Databricks Unity Gateway
-GPT OSS 20B Foundation Model
-      |
-Intelligent Tool Selection
-      |
-      +-- General Knowledge
-      |       |
-      |   Direct LLM Response
-      |
-      +-- Enterprise Financial Data
-              |
-          Python Genie Client
-              |
-          Databricks Genie REST API
-              |
-          SQL Warehouse
-              |
-          Unity Catalog / Gold Views
-              |
-          Structured Query Results
-              |
-          AI Response + Actual Data + SQL
-```
+![Architecture: user, Streamlit app, AI agent and GPT OSS 20B routing to a direct answer or to Genie, SQL warehouse and Unity Catalog views](architecture.png)
 
 ## 4. Key Features
 
