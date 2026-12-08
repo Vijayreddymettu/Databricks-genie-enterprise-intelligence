@@ -1,5 +1,9 @@
 # Financial Reconciliation Genie
 
+![Databricks](https://img.shields.io/badge/Databricks-Genie-FF3621) ![pattern](https://img.shields.io/badge/pattern-Medallion-b5651d) ![storage](https://img.shields.io/badge/storage-Delta%20Lake-00ADD8)
+
+![Genie finding and tracing a premium mismatch](screenshots/demo.gif)
+
 ## Business problem
 Finance needs to detect gross written premium (GWP) differences and trace them to the affected policy, transaction and processing stage without manually writing SQL.
 
@@ -38,9 +42,24 @@ Baseline: 10,000 synthetic transactions, USD 92,497,348.23 GWP. A controlled +US
 ![Transaction identification](screenshots/03_transaction.png)
 ![Stage trace](screenshots/04_stage_trace.png)
 
+## Engineering decisions worth explaining
+
+- **Compare at a common grain.** Each stage is aggregated before joining, so duplicate rows cannot multiply totals.
+- **Signed premiums.** Cancellations stay negative, and net and absolute variance are reported separately.
+- **Batch and currency isolation.** Totals from different batches or currencies are never added together.
+- **Check the AI.** Generated SQL is reviewed, and a suggested cause is treated as a hypothesis until proven.
+
+## What's next
+
+- Formal Genie benchmarks and complete automated coverage
+- Multi-currency validation and Gold-to-General-Ledger reconciliation
+- Production permission testing
+- A clean rerun of the exported notebooks and a captured end-to-end recovery check
+- Native Genie and dashboard exports
+
 ## Supporting material
-- [Genie configuration reconstruction](notebooks/01_Financial_Reconciliation/03_genie_configuration/README.md)
-- [Dashboard reconstruction](dashboard/README.md)
+- [Genie configuration](notebooks/01_Financial_Reconciliation/03_genie_configuration/README.md)
+- [Dashboard design](dashboard/README.md)
 - [Test results and limitations](test_results/README.md)
 
-Native Genie and dashboard exports are not included. No claim of production readiness or complete automated benchmark coverage.
+This is a lab on synthetic data, not a production deployment.
